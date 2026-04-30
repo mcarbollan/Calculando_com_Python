@@ -11,5 +11,5 @@ número_6=int(input("insira o sexto número"))
 print(número_5 / número_6)
 
 número_7=int(input("insira o sétimo número"))
-número_8=int(input("insira o sétimo número"))
+número_8=int(input("insira o oitavo número"))
 print(número_7 * número_8)
